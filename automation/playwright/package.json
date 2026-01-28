@@ -1,0 +1,17 @@
+{
+  "name": "career-automation",
+  "version": "1.0.0",
+  "description": "Playwright automation for job applications",
+  "main": "auto_apply_cli.js",
+  "scripts": {
+    "apply": "node auto_apply_cli.js",
+    "discover": "node job_discovery_cli.js"
+  },
+  "dependencies": {
+    "playwright": "^1.40.0",
+    "playwright-extra": "^4.3.6",
+    "puppeteer-extra-plugin-stealth": "^2.11.2",
+    "nodemailer": "^6.9.8",
+    "dotenv": "^16.3.1"
+  }
+}
