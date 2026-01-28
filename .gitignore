@@ -8,6 +8,7 @@ __pycache__/
 env/
 venv/
 .venv/
+package-lock.json
 
 # Environment variables
 .env
@@ -40,6 +41,7 @@ screenshots/
 Thumbs.db
 
 # Data files (may contain sensitive info)
+backend/data/resumes/*.pdf
 data/resumes/
 
 # Jupyter
